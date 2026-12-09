@@ -57,6 +57,10 @@ I repair and maintain laboratory equipment for a living. I'm a field technician,
 
 **Now: Grok agents and bots.** I'm learning to work with Grok agents and bots, which recently cleaned up the project's configuration and repository on their own.
 
+## Spin-off: suivi-gaz
+
+[suivi-gaz](https://github.com/gregsmithgws-ygreg/suivi-gaz) is an open-source (MIT) refrigerant gas cylinder tracking app (Flask + SQLite) spun off from TechLabo.
+
 ## Roadmap
 
 ### PipDad (concept)
@@ -77,6 +81,7 @@ That's what sets it apart from an iPad or any consumer tablet: it should plug st
 ## Links
 
 - GitHub profile: [github.com/gregsmithgws-ygreg](https://github.com/gregsmithgws-ygreg)
+- suivi-gaz: [github.com/gregsmithgws-ygreg/suivi-gaz](https://github.com/gregsmithgws-ygreg/suivi-gaz)
 
 ---
 
